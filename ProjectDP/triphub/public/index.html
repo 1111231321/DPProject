@@ -1,0 +1,24 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voyago — путешествия целиком</title><link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<div id="splash" aria-hidden="true"><svg viewBox="0 0 600 340">
+<defs><radialGradient id="g"><stop stop-color="#FFD9A0" stop-opacity=".9"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="470" cy="80" r="80" fill="url(#g)"/><circle cx="470" cy="80" r="22" fill="#FFF1D6"/>
+<path class="stars" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M40 40h0M110 90h0M190 30h0M260 70h0M350 25h0M560 140h0M80 150h0M300 130h0"/>
+<path fill="#3D4F8F" d="M0 270L110 170l70 70 90-100 120 130 90-80 120 90v60H0z"/><path fill="#1E2B5C" d="M0 290q150-60 300-10t300-10v70H0z"/>
+<g class="liner"><path stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-dasharray="40 8" d="M-200 8H-6M-160 18H6"/><path fill="#E8EDFA" d="M0 0h95q28 2 36 14-8 9-30 9H14Q2 20 0 0z"/><path fill="#FF5C39" d="M2 2L-8-30h16L32 2z"/><path fill="#AAB6D8" d="M52 14h32L48 50H34z"/><path stroke="#2B4C9B" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 11" d="M30 9h70M116 9h4"/></g>
+<g transform="translate(400 215)"><g class="smoke" fill="#fff"><circle cx="90" cy="-12" r="7"/><circle cx="96" cy="-28" r="10"/><circle cx="106" cy="-48" r="13"/></g><path fill="#B93F2A" d="M82-4h16v34H82z"/><path fill="#F7EFE4" d="M0 30h120v75H0z"/><path fill="#E4573D" d="M-14 36L60-18l74 54z"/><path class="lamp" d="M14 50h26v24H14zM52 10h16v16H52z"/><path stroke="#1E2B5C" stroke-width="2" d="M27 50v24M14 62h26"/><path fill="#FFD36B" d="M72 55h30v50H72z"/><path class="door" fill="#6B3A2A" d="M72 55h30v50H72z"/></g>
+<g class="man"><g transform="translate(240 270)" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"><circle cy="-22" r="8" fill="#FFD9B8" stroke="none"/><path d="M0-10v22M0-6l14 14"/><path class="leg" d="M0 12v22"/><path class="leg two" d="M0 12v22"/><path stroke="#FF5C39" stroke-width="16" d="M-8-6v12"/><rect x="14" y="10" width="14" height="22" rx="3" fill="#FFC83D" stroke="none"/></g></g>
+</svg><b>Voyago</b><i></i></div>
+<header><a href="#search" class="logo" aria-label="Voyago">Voyag<svg viewBox="-20 -20 44 40"><path transform="rotate(-35)" d="M22 0L6-3-4-18h-6l5 16-11 1-5-6h-4l3 10-3 10h4l5-6 11 1-5 16h6L6 3z"/></svg></a><nav><a href="#favorites">Избранное</a><a href="#auth" id="account">Войти</a></nav></header>
+<section id="search">
+<div class="hero"><h1>Куда отправимся?</h1><p>Перелёты, жильё и туры в одном месте</p></div>
+<div class="panel"><div class="tabs"><button data-type="flight" class="on">Перелёты</button><button data-type="stay">Жильё</button><button data-type="tour">Туры</button></div>
+<form id="find"><input name="city" placeholder="Город назначения"><select name="sort"><option value="asc">Сначала дешёвые</option><option value="desc">Сначала дорогие</option></select><button>Найти</button></form></div>
+<main><h2>Предложения</h2><p class="note">Цены демонстрационные. Фото: Wikimedia Commons, служат иллюстрациями.</p><div id="results" class="grid"></div></main></section>
+<section id="offer"><div class="hero" id="cover"><h1 id="oname"></h1><p id="osub"></p></div><main id="detail"></main></section>
+<section id="auth"><form id="login" class="box"><h1 id="title">С возвращением</h1>
+<div class="tabs"><button type="button" data-mode="login" class="on">Вход</button><button type="button" data-mode="register">Регистрация</button></div>
+<input name="name" placeholder="Ваше имя" hidden><input name="email" type="email" placeholder="Почта" required><input name="password" type="password" placeholder="Пароль (от 8 символов)" required>
+<label><input type="checkbox" id="eye"> Показать пароль</label><button id="enter">Войти</button></form></section>
+<section id="favorites"><main><h2>Избранное</h2><div id="saved" class="grid"></div></main></section>
+<p id="msg" role="status"></p><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script><script src="app.js"></script>
